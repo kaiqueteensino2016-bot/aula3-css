@@ -1,0 +1,55 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family:'Poppins', sans-serif;S
+}
+
+/*A cor de fundo deste site será azul*/
+body{
+    display: flex;
+    justify-content:center;
+    min-height:100vh;
+    background-color: rgb(156, 163, 164);
+}
+
+.container{
+    display:flex;
+    justify-content:center;
+    align-items: center;
+    flex-wrap: wrap;
+    max-width: 1200px;
+}
+
+.container .card{
+    position: relative;
+    width: 320px;
+    height: 440px;
+    /* Sombras ajustadas para um brilho sutil roxa*/
+    box-shadow: inset 5px 5px 5px rgba(0, 0, 0, 0.997),
+                inset -5px -5px 15px rgb(0, 0, 0),
+                5px 5px 15px rgba(0, 0, 0, 0.942);
+    border-radius: 15px;
+    margin: 30px;
+}
+.container .card .box{
+    position: absolute;
+    top: 20px;
+    left:20px;
+    right: 20px;
+    bottom: 20px;
+    background: #003944;/* fundo interno um pouco mais claro que o body*/
+    border: 1px solid 3222;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.5s;
+}
+.container .card:hover .box{
+    transform: translateY(-50px);
+    background: linear-gradient(45deg, #eef8ff,#00b3ff);
+    box-shadow: 0 15px 35px rgba(136, 0, 255, 0.4);
+}
